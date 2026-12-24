@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23T21:01:24Z",
+  "updated": "2026-12-24T02:12:03Z",
   "data": {
     "sp": {
-      "price": 7378.45,
+      "price": 7378.44,
       "chgPct": 0.86,
       "src": "GHA"
     },
@@ -12,28 +12,28 @@
       "src": "GHA"
     },
     "dji": {
-      "price": 50106.52,
+      "price": 50106.46,
       "chgPct": 0.68,
       "src": "GHA"
     },
     "inr": {
       "price": 92.83,
-      "chgPct": 0.06,
+      "chgPct": 0.0,
       "src": "GHA"
     },
     "crude": {
-      "price": 81.37,
-      "chgPct": -2.91,
+      "price": 81.27,
+      "chgPct": -3.03,
       "src": "GHA"
     },
     "gold": {
-      "price": 3634.9,
-      "chgPct": 1.03,
+      "price": 3639.9,
+      "chgPct": 1.17,
       "src": "GHA"
     },
     "silver": {
-      "price": 42.12,
-      "chgPct": 2.46,
+      "price": 42.21,
+      "chgPct": 2.66,
       "src": "GHA"
     },
     "n50": {
@@ -147,18 +147,18 @@
       "src": "GHA"
     },
     "u_BRK": {
-      "price": 585.34,
-      "chgPct": 0.53,
+      "price": 585.42,
+      "chgPct": 0.54,
       "src": "GHA"
     },
     "u_JPM": {
-      "price": 308.86,
-      "chgPct": 0.44,
+      "price": 308.99,
+      "chgPct": 0.48,
       "src": "GHA"
     },
     "u_UNH": {
-      "price": 346.08,
-      "chgPct": 0.51,
+      "price": 346.31,
+      "chgPct": 0.57,
       "src": "GHA"
     }
   },
